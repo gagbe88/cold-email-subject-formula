@@ -8,16 +8,16 @@ MAX_CHARS = 280
 
 CANDIDATES = [
     {
-        "formula": "{Metric} {change} at {Company} in {timeframe}",
+        "formula": "{Problem} down {Number} at {Company} in {timeframe}",
         "slots": {
-            "Metric": "checkout abandonment",
-            "change": "cut 31%",
+            "Problem": "abandoned carts",
+            "Number": "31%",
             "Company": "Pellum Stores",
             "timeframe": "five weeks",
         },
         "refill": {
-            "Metric": "no show rate",
-            "change": "halved",
+            "Problem": "no shows",
+            "Number": "40%",
             "Company": "Wren Physio",
             "timeframe": "two weeks",
         },
